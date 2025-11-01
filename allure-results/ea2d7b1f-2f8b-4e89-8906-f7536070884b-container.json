@@ -1,0 +1,1 @@
+{"uuid":"ea2d7b1f-2f8b-4e89-8906-f7536070884b","name":"TC01LoginTest.quit","children":["e7d0be15-d72f-4edc-9d79-ca1f2a6ccb63"],"description":"","befores":[],"afters":[{"name":"quit","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1736035195915,"stop":1736035198149}],"start":1736035195914,"stop":1736035198149}

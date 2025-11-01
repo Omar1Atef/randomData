@@ -1,0 +1,1 @@
+{"uuid":"9daaa80d-2ead-4d32-bf05-5d867c9cfe4a","name":"TestCases.TC02HomeTest.quit","children":["cfaaaf03-f33e-46a4-b0ab-a040486da05e"],"description":"","befores":[],"afters":[{"name":"quit","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1736536090666,"stop":1736536091968}],"start":1736536090665,"stop":1736536091968}

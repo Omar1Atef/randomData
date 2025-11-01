@@ -1,0 +1,1 @@
+{"uuid":"381ad5a6-b582-44d5-853e-1cedcc9589c3","name":"TC01LoginTest.setUpDriver","children":["ce8dd00b-e3f6-4377-980d-b74ea2a9e2be"],"description":"","befores":[{"name":"setUpDriver","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1736171832448,"stop":1736171900434}],"afters":[],"start":1736171832448,"stop":1736171900434}
